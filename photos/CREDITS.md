@@ -29,6 +29,20 @@
 
 ## 파일명과 사진의 대응 범위
 
-`보리_발.jpg`와 `첫째_콩떡.jpg`에는 같은 고양이 원본에서 얼굴이 보이지 않는 발 부분을 사용합니다. `보리_트리.jpg`에는 트리를, 핀스타의 `등산 사진`에는 산 풍경을 사용합니다. `마이크.jpg`는 상표가 없는 스탠드 마이크입니다.
+`보리_발.jpg`에는 발 부분을 사용합니다. 핀스타의 `등산 사진`에는 산 풍경을 사용합니다. `마이크.jpg`는 상표가 없는 스탠드 마이크입니다.
 
-나머지 고양이 파일, 방송 화면·스튜디오·계약서, `메모_칠판.jpg`, `영수증_사료.jpg`, `영수증_택시.jpg`, `스크린샷_예비코드.png`, `편의점_신상.jpg`에는 중립 이미지 표시를 사용합니다. `손주 사진`도 이미지 표시만 제공합니다. 누리 사료 배너는 사진 없이 그렸습니다.
+핀스타에서 아래의 `pinsta-*.webp` 파일은 OpenAI 이미지 생성 도구로 제작한 게임용 합성 이미지입니다.
+
+| 파일 | 게임 속 사진 |
+|---|---|
+| `pinsta-bori-window.webp` | 창가의 보리 |
+| `pinsta-bori-birthday.webp` | 보리와 생일 케이크 |
+| `pinsta-bori-tree.webp` | 넘어진 트리와 보리 |
+| `pinsta-broadcast-milestone.webp` | 하린의 방송 자리 |
+| `pinsta-windowless-studio.webp` | 창문 없는 새 스튜디오 |
+| `pinsta-contract-back.webp` | 뒤집어 놓은 계약서 |
+| `pinsta-kongtteok-last.webp` | 2019년의 콩떡 |
+| `pinsta-balcony-geranium.webp` | 베란다의 제라늄 |
+| `pinsta-grandchild-100days.webp` | 백일의 작은 손과 발 |
+
+`gallery-*.webp` 역시 OpenAI 이미지 생성 도구로 제작한 게임용 합성 이미지입니다. 하린의 기기 갤러리, 사진 첨부, 방송 썸네일에 사용합니다. 기기 백업과 채팅에서 같은 사진을 참조할 때는 원본을 공유합니다.
